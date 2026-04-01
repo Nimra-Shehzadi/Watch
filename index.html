@@ -1,0 +1,330 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXORA — Masters of Time</title>
+    <meta name="description"
+        content="LUXORA — A luxury watchmaker crafting precision timepieces since 1847. Discover the art of horology." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ── CURSOR GLOW ── -->
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <!-- ── SOUND TOGGLE ── -->
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <!-- ── NAVBAR ── -->
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#specs">Craftsmanship</a></li>
+            <li><a href="#support">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── HERO SECTION ── -->
+    <section id="hero" class="hero-section">
+        <canvas id="particleCanvas" class="particle-layer"></canvas>
+
+        <div class="hero-bg-glow"></div>
+
+        <div class="hero-content">
+            <div class="hero-text" id="heroText">
+                <p class="hero-eyebrow">Since 1847</p>
+                <h1 class="hero-title">LUXORA</h1>
+                <p class="hero-subtitle">Masters of Time</p>
+                <div class="hero-divider"></div>
+                <p class="hero-tagline">Each watch is a testament to 175 years of horological mastery,<br>assembled over
+                    1,200 hours by a single watchmaker.</p>
+                <div class="hero-actions">
+                    <a href="#collection" class="primary-btn shimmer-btn" id="exploreBtn">
+                        <span class="shimmer-overlay"></span>
+                        Explore Collection
+                    </a>
+                    <a href="#story" class="glass-btn hero-glass-btn">Our Legacy</a>
+                </div>
+            </div>
+
+            <div class="hero-watch-wrap" id="heroWatchWrap">
+                <div class="watch-3d-stage" id="watch3DStage">
+                    <div class="watch-glow-ring"></div>
+                    <img src="hero-watch.png" alt="LUXORA Luxury Tourbillon Watch" class="hero-watch-img"
+                        id="heroWatchImg" />
+                    <div class="watch-reflection"></div>
+                </div>
+                <!-- Floating spec badges -->
+                <div class="spec-badge spec-badge-tl">
+                    <span class="badge-label">Movement</span>
+                    <span class="badge-val">Caliber AE-320</span>
+                </div>
+                <div class="spec-badge spec-badge-tr">
+                    <span class="badge-label">Power Reserve</span>
+                    <span class="badge-val">72 Hours</span>
+                </div>
+                <div class="spec-badge spec-badge-bl">
+                    <span class="badge-label">Frequency</span>
+                    <span class="badge-val">28,800 bph</span>
+                </div>
+                <div class="spec-badge spec-badge-br">
+                    <span class="badge-label">Crystal</span>
+                    <span class="badge-val">Double-dome Sapphire</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll to discover</span>
+        </div>
+    </section>
+
+    <!-- ── COLLECTION SECTION ── -->
+    <section id="collection" class="collection-section">
+        <div class="section-header">
+            <p class="section-eyebrow">The Collection</p>
+            <h2 class="section-title">Timeless Masterpieces</h2>
+            <p class="section-sub">Three expressions of the same relentless pursuit of perfection.</p>
+        </div>
+        <div class="collection-grid">
+            <div class="collection-card glass-card" data-delay="0">
+                <div class="card-image-wrap">
+                    <img src="perpetual-card.png" alt="LUXORA Perpetual" class="card-img" loading="lazy" />
+                    <div class="card-img-overlay"></div>
+                </div>
+                <div class="card-body">
+                    <span class="card-tag">New Arrival</span>
+                    <h3 class="card-name">LUXORA Perpetual</h3>
+                    <p class="card-desc">Perpetual calendar with astronomical moon phase complication.</p>
+                    <div class="card-footer">
+                        <span class="card-price">CHF 48,500</span>
+                        <a href="perpetual.html" class="glass-btn" id="btn-perpetual">Discover</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card glass-card featured" data-delay="1">
+                <div class="card-badge">Signature</div>
+                <div class="card-image-wrap">
+                    <img src="card-tourbillon.png" alt="LUXORA Tourbillon" class="card-img" loading="lazy" />
+                    <div class="card-img-overlay"></div>
+                </div>
+                <div class="card-body">
+                    <span class="card-tag">Bestseller</span>
+                    <h3 class="card-name">LUXORA Tourbillon</h3>
+                    <p class="card-desc">Flying tourbillon with 320 individually crafted components.</p>
+                    <div class="card-footer">
+                        <span class="card-price">CHF 124,000</span>
+                        <a href="tourbillon.html" class="glass-btn" id="btn-tourbillon">Discover</a>
+                    </div>
+                </div>
+            </div>
+            <div class="collection-card glass-card" data-delay="2">
+                <div class="card-image-wrap">
+                    <img src="card-grand.png" alt="LUXORA Grand Complication" class="card-img" loading="lazy" />
+                    <div class="card-img-overlay"></div>
+                </div>
+                <div class="card-body">
+                    <span class="card-tag">Limited — 12 Pieces</span>
+                    <h3 class="card-name">LUXORA Grand Complication</h3>
+                    <p class="card-desc">Seven complications in a single breathtaking movement.</p>
+                    <div class="card-footer">
+                        <span class="card-price">CHF 285,000</span>
+                        <a href="grand.html" class="glass-btn" id="btn-grand">Discover</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── STORY SECTION ── -->
+    <section id="story" class="story-section">
+        <div class="story-inner">
+            <div class="story-text">
+                <p class="section-eyebrow">Our Story</p>
+                <h2 class="section-title">175 Years of<br /><em>Pure Obsession</em></h2>
+                <p>Founded in 1847 in the Vallée de Joux, LUXORA was born from a single obsession: creating timepieces
+                    that transcend their era. Each watch is a testament to 175 years of horological mastery,
+                    hand-assembled over 1,200 hours by a single watchmaker.</p>
+                <p>We do not make watches. We build heirlooms that pass from generation to generation, carrying the
+                    heartbeat of precision through time.</p>
+                <div class="story-stats">
+                    <div class="stat">
+                        <span class="stat-num" data-target="1847">0</span>
+                        <span class="stat-label">Founded</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-target="320">0</span>
+                        <span class="stat-label">Components</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-target="1200">0</span>
+                        <span class="stat-label">Hours / Piece</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-num" data-target="12">0</span>
+                        <span class="stat-label">Master Watchmakers</span>
+                    </div>
+                </div>
+                <a href="story.html" class="glass-btn" style="margin-top: 32px; display: inline-flex;">Read Full
+                    Story</a>
+            </div>
+            <div class="story-visual">
+                <div class="story-frame glass-card">
+                    <img src="story-atelier.png" alt="Watchmaking atelier" class="story-img" loading="lazy" />
+                    <div class="story-caption">Le Locle Atelier — Est. 1847</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SPECS SECTION ── -->
+    <section id="specs" class="specs-section">
+        <div class="section-header">
+            <p class="section-eyebrow">Technical Excellence</p>
+            <h2 class="section-title">Beyond Ordinary</h2>
+            <p class="section-sub">Every component tells a story of uncompromising precision.</p>
+        </div>
+        <div class="specs-grid">
+            <div class="spec-item glass-card">
+                <div class="spec-icon">⚙️</div>
+                <h4>Caliber AE-320</h4>
+                <p>In-house movement, hand-finished with Geneva stripes and perlage decoration</p>
+            </div>
+            <div class="spec-item glass-card">
+                <div class="spec-icon">💎</div>
+                <h4>Sapphire Crystal</h4>
+                <p>Double-domed sapphire with 12-layer anti-reflective coating on both sides</p>
+            </div>
+            <div class="spec-item glass-card">
+                <div class="spec-icon">🔩</div>
+                <h4>320 Components</h4>
+                <p>Each part polished by hand to a mirror finish by our master finisseurs</p>
+            </div>
+            <div class="spec-item glass-card">
+                <div class="spec-icon">⏱️</div>
+                <h4>±1 sec/day</h4>
+                <p>COSC-certified chronometer precision, tested across 6 positions and 5 temperatures</p>
+            </div>
+            <div class="spec-item glass-card">
+                <div class="spec-icon">🌊</div>
+                <h4>100m Water Resistance</h4>
+                <p>Helium escape valve and triple-sealed crown for aquatic performance</p>
+            </div>
+            <div class="spec-item glass-card">
+                <div class="spec-icon">🏆</div>
+                <h4>COSC Certified</h4>
+                <p>Official chronometer certification from the Contrôle Officiel Suisse des Chronomètres</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ORDER / CTA SECTION ── -->
+    <section id="order" class="order-section">
+        <div class="order-inner glass-card">
+            <p class="section-eyebrow">Bespoke Experience</p>
+            <h2 class="section-title">Reserve Your Timepiece</h2>
+            <p class="order-sub">Each LUXORA is built to order. Reserve yours today and our concierge will contact you
+                within 24 hours to begin your bespoke journey.</p>
+            <div class="order-form">
+                <input type="text" id="user-name" placeholder="Your Name" class="glass-input" aria-label="Your name" />
+                <input type="email" id="user-email" placeholder="Your Email" class="glass-input"
+                    aria-label="Your email" />
+                <select id="user-model" class="glass-input" aria-label="Select model">
+                    <option value="" disabled selected>Select Your Model</option>
+                    <option value="perpetual">LUXORA Perpetual — CHF 48,500</option>
+                    <option value="tourbillon">LUXORA Tourbillon — CHF 124,000</option>
+                    <option value="grand">LUXORA Grand Complication — CHF 285,000</option>
+                </select>
+                <button class="primary-btn shimmer-btn" id="reserveBtn">
+                    <span class="shimmer-overlay"></span>
+                    Reserve Now
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SUPPORT SECTION ── -->
+    <section id="support" class="support-section">
+        <div class="section-header">
+            <p class="section-eyebrow">White-Glove Service</p>
+            <h2 class="section-title">Support</h2>
+        </div>
+        <div class="support-grid">
+            <div class="support-card glass-card">
+                <div class="support-icon">📞</div>
+                <h4>Private Concierge</h4>
+                <p>A dedicated advisor available 24/7 for our clients worldwide.</p>
+                <a href="support.html#concierge" class="text-link glass-btn"
+                    style="margin-top:16px; display:inline-flex;">Contact Concierge</a>
+            </div>
+            <div class="support-card glass-card">
+                <div class="support-icon">🛡️</div>
+                <h4>Lifetime Service</h4>
+                <p>Every LUXORA comes with lifetime in-house servicing at our Le Locle atelier.</p>
+                <a href="support.html#service" class="text-link glass-btn"
+                    style="margin-top:16px; display:inline-flex;">Learn More</a>
+            </div>
+            <div class="support-card glass-card">
+                <div class="support-icon">📦</div>
+                <h4>Bespoke Delivery</h4>
+                <p>Hand-delivered by our courier in a bespoke mahogany presentation case.</p>
+                <a href="support.html#delivery" class="text-link glass-btn"
+                    style="margin-top:16px; display:inline-flex;">Request Info</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

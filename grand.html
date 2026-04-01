@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXORA Grand Complication — CHF 285,000 | Masters of Time</title>
+    <meta name="description"
+        content="LUXORA Grand Complication — Seven complications in a single breathtaking movement. Limited to 12 pieces." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="inner.css" />
+</head>
+
+<body>
+
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#collection">Collection</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="index.html#specs">Craftsmanship</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="index.html#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="grand-hero.png" alt="LUXORA Grand Complication" />
+        </div>
+        <div class="page-hero-content">
+            <p class="section-eyebrow">Ultra-Limited · Only 12 Pieces · CHF 285,000</p>
+            <h1 class="page-hero-title">LUXORA<br><em style="color:var(--gold-light);font-style:italic;">Grand
+                    Complication</em></h1>
+            <p class="page-hero-sub">Seven complications. One breathtaking movement. The rarest and most complex watch
+                LUXORA has ever created.</p>
+            <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+                <a href="index.html#order" class="primary-btn shimmer-btn">
+                    <span class="shimmer-overlay"></span>
+                    Inquire to Reserve
+                </a>
+                <a href="index.html#collection" class="glass-btn">← Back to Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── 7 COMPLICATIONS GRID ── -->
+    <section style="padding: 100px 24px; background: var(--black-rich);">
+        <div class="section-header reveal-on-scroll">
+            <p class="section-eyebrow">Seven Complications</p>
+            <h2 class="section-title">Every Measure of Time</h2>
+            <p class="section-sub">In a watch measuring just 46mm, LUXORA has integrated seven of horology's greatest
+                complications.</p>
+        </div>
+        <div class="specs-grid" style="max-width:1100px; margin: 0 auto;">
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">🌀</div>
+                <h4>Flying Tourbillon</h4>
+                <p>A cage of 68 components completing one rotation per minute, counteracting gravitational error.</p>
+            </div>
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">📅</div>
+                <h4>Perpetual Calendar</h4>
+                <p>Tracks day, date, month, and leap year automatically until the year 2100.</p>
+            </div>
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">🌙</div>
+                <h4>Astronomical Moon Phase</h4>
+                <p>Accurate to one day every 122 years via a precision differential gear mechanism.</p>
+            </div>
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">🎵</div>
+                <h4>Minute Repeater</h4>
+                <p>Chimes the time acoustically on demand via two coiled steel gongs. 112dB output.</p>
+            </div>
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">⏱️</div>
+                <h4>Rattrapante Chronograph</h4>
+                <p>Split-second chronograph for measuring two simultaneous elapsed times.</p>
+            </div>
+            <div class="spec-item glass-card reveal-on-scroll">
+                <div class="spec-icon">🔔</div>
+                <h4>Westminster Chime</h4>
+                <p>Four-hammer, four-gong mechanism struck on the quarter hour in full Westminster melody.</p>
+            </div>
+        </div>
+        <div style="text-align:center; margin-top:48px;" class="reveal-on-scroll">
+            <div class="spec-item glass-card" style="max-width:380px; margin: 0 auto; padding:32px;">
+                <div class="spec-icon">🌟</div>
+                <h4>Equation of Time</h4>
+                <p>Displays the difference between solar time and civil time — varying up to ±16 minutes throughout the
+                    year.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── DETAIL SECTION ── -->
+    <section class="detail-section" style="background:#050505;">
+        <div class="detail-inner reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="grand-movement.png" alt="Grand Complication Movement" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Movement</p>
+                <h2 class="section-title">16 Years in<br><em>The Making</em></h2>
+                <p>The Grand Complication movement took 16 years of research and development, three generations of
+                    master watchmakers, and over 8,000 individual engineering hours.</p>
+                <p>It contains 1,428 individual components — hand-finished, hand-assembled, and individually tested
+                    across six positions and five temperatures over a 30-day period.</p>
+                <ul class="detail-specs-list">
+                    <li><span>Total Components</span><span>1,428 pieces</span></li>
+                    <li><span>Assembly Time</span><span>3,600 hours</span></li>
+                    <li><span>Case Material</span><span>Bespoke 18k Gold Alloy</span></li>
+                    <li><span>Case Diameter</span><span>46mm</span></li>
+                    <li><span>Crystal</span><span>Triple-dome Sapphire</span></li>
+                    <li><span>Production</span><span>12 pieces worldwide</span></li>
+                </ul>
+                <a href="index.html#order" class="primary-btn shimmer-btn"
+                    style="margin-top:32px; display:inline-flex;">
+                    <span class="shimmer-overlay"></span>
+                    Request Acquisition Details
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="index.html#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

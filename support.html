@@ -1,0 +1,241 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Support — LUXORA | White-Glove Service</title>
+    <meta name="description"
+        content="LUXORA Support — Private concierge, lifetime servicing, and bespoke delivery. Our team is at your service 24/7." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="inner.css" />
+</head>
+
+<body>
+
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#collection">Collection</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="index.html#specs">Craftsmanship</a></li>
+            <li><a href="support.html" style="color:var(--gold);">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="index.html#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="page-hero" style="min-height:55vh;">
+        <div class="page-hero-bg">
+            <img src="tourbillon-hero.png" alt="LUXORA Support" />
+        </div>
+        <div class="page-hero-content">
+            <p class="section-eyebrow">White-Glove Service</p>
+            <h1 class="page-hero-title">We Are<br><em style="color:var(--gold-light);font-style:italic;">At Your
+                    Service</em></h1>
+            <p class="page-hero-sub">Lifetime support. A dedicated concierge. Available 24 hours a day, in 16 languages,
+                anywhere in the world.</p>
+        </div>
+    </section>
+
+    <!-- ── 3 SERVICE PILLARS ── -->
+    <section style="padding: 100px 24px; background: var(--black-rich);">
+        <div class="section-header reveal-on-scroll">
+            <p class="section-eyebrow">Our Commitment</p>
+            <h2 class="section-title">Lifetime Partnership</h2>
+        </div>
+        <div class="support-grid" style="max-width:1000px; margin: 0 auto;">
+            <div class="support-card glass-card reveal-on-scroll" id="concierge">
+                <div class="support-icon">📞</div>
+                <h4>Private Concierge</h4>
+                <p>Each LUXORA client is assigned a personal watchmaking concierge who speaks your language and is
+                    available 24/7 via telephone, email, or secure messenger.</p>
+                <a href="tel:+41219001847" class="glass-btn" style="margin-top:20px; display:inline-flex;">+41 21 900
+                    1847</a>
+            </div>
+            <div class="support-card glass-card reveal-on-scroll" id="service">
+                <div class="support-icon">🛡️</div>
+                <h4>Lifetime Servicing</h4>
+                <p>Every LUXORA is covered by a lifetime service guarantee. We recommend a service every 5–7 years,
+                    performed exclusively by the master watchmaker who originally assembled your piece.</p>
+                <a href="mailto:service@LUXORA.ch" class="glass-btn"
+                    style="margin-top:20px; display:inline-flex;">service@LUXORA.ch</a>
+            </div>
+            <div class="support-card glass-card reveal-on-scroll" id="delivery">
+                <div class="support-icon">📦</div>
+                <h4>Bespoke Delivery</h4>
+                <p>Your timepiece is hand-delivered anywhere in the world by a vetted LUXORA courier in a bespoke
+                    mahogany presentation case with white-linen lining.</p>
+                <a href="#contact-form" class="glass-btn" style="margin-top:20px; display:inline-flex;">Request
+                    Delivery</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section style="padding: 80px 24px; background: #050505;">
+        <div class="section-header reveal-on-scroll">
+            <p class="section-eyebrow">Frequent Questions</p>
+            <h2 class="section-title">FAQs</h2>
+        </div>
+        <div style="max-width:760px; margin: 0 auto; display:flex; flex-direction:column; gap:16px;"
+            class="reveal-on-scroll">
+            <details class="glass-card" style="padding:24px 28px; cursor:pointer;">
+                <summary
+                    style="font-family:var(--font-serif); font-size:1.1rem; color:var(--white); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+                    How long does it take to build my watch?
+                    <span style="color:var(--gold); font-size:1.5rem; transition:transform 0.3s;">+</span>
+                </summary>
+                <p style="margin-top:16px; color:var(--white-dim); font-size:0.9rem; line-height:1.8;">Each LUXORA is
+                    assembled from scratch to your order. The typical lead time is 12–18 months from reservation.
+                    Complex commissions (Grand Complication) may require up to 36 months. Your concierge will provide a
+                    personalised timeline.</p>
+            </details>
+            <details class="glass-card" style="padding:24px 28px; cursor:pointer;">
+                <summary
+                    style="font-family:var(--font-serif); font-size:1.1rem; color:var(--white); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+                    What does "lifetime service" include?
+                    <span style="color:var(--gold); font-size:1.5rem;">+</span>
+                </summary>
+                <p style="margin-top:16px; color:var(--white-dim); font-size:0.9rem; line-height:1.8;">Full movement
+                    service (cleaning, lubrication, adjustment), case and bracelet polishing, crystal replacement if
+                    damaged, gasket renewal, and a full precision test upon return. All labour is covered at no cost for
+                    the lifetime of the watch.</p>
+            </details>
+            <details class="glass-card" style="padding:24px 28px; cursor:pointer;">
+                <summary
+                    style="font-family:var(--font-serif); font-size:1.1rem; color:var(--white); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+                    Can I personalise my timepiece?
+                    <span style="color:var(--gold); font-size:1.5rem;">+</span>
+                </summary>
+                <p style="margin-top:16px; color:var(--white-dim); font-size:0.9rem; line-height:1.8;">Yes. Every
+                    LUXORA is built to order, which means case metal, dial colour, strap material, strap colour, case
+                    engraving, hands finish, and even movement finishing colour are all personalised. Discuss options
+                    with your concierge.</p>
+            </details>
+            <details class="glass-card" style="padding:24px 28px; cursor:pointer;">
+                <summary
+                    style="font-family:var(--font-serif); font-size:1.1rem; color:var(--white); cursor:pointer; list-style:none; display:flex; justify-content:space-between; align-items:center;">
+                    Is there a resale or buy-back programme?
+                    <span style="color:var(--gold); font-size:1.5rem;">+</span>
+                </summary>
+                <p style="margin-top:16px; color:var(--white-dim); font-size:0.9rem; line-height:1.8;">LUXORA maintains
+                    a white-glove resale programme for original owners wishing to pass their timepiece to a new
+                    custodian. We authenticate, service, and re-certificate every piece before it changes hands.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- ── CONTACT FORM ── -->
+    <section id="contact-form" class="support-form-section">
+        <div class="support-form-wrap glass-card reveal-on-scroll">
+            <p class="section-eyebrow">Get In Touch</p>
+            <h2 class="section-title" style="font-size:2.4rem; margin-bottom:12px;">Contact Us</h2>
+            <p style="color:var(--white-dim); margin-bottom:32px; font-size:0.9rem;">Your concierge will respond within
+                2 hours during business hours (Geneva time).</p>
+            <div class="order-form" id="contactForm">
+                <input type="text" id="contact-name" placeholder="Your Name" class="glass-input" aria-label="Name" />
+                <input type="email" id="contact-email" placeholder="Your Email" class="glass-input"
+                    aria-label="Email" />
+                <input type="tel" id="contact-phone" placeholder="Phone (optional)" class="glass-input"
+                    aria-label="Phone" />
+                <select id="contact-subject" class="glass-input" aria-label="Subject">
+                    <option value="" disabled selected>Select Topic</option>
+                    <option>Reservation & Ordering</option>
+                    <option>Watch Servicing</option>
+                    <option>Bespoke Personalisation</option>
+                    <option>Delivery Enquiry</option>
+                    <option>Authentication & Resale</option>
+                    <option>Other</option>
+                </select>
+                <textarea id="contact-message" placeholder="Your message…" class="glass-input" rows="5"
+                    aria-label="Message"></textarea>
+                <button class="primary-btn shimmer-btn" id="contactBtn">
+                    <span class="shimmer-overlay"></span>
+                    Send Message
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="index.html#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Support page specific: contact form
+        const contactBtn = document.getElementById('contactBtn');
+        if (contactBtn) {
+            contactBtn.addEventListener('click', () => {
+                const name = document.getElementById('contact-name').value.trim();
+                const email = document.getElementById('contact-email').value.trim();
+                const msg = document.getElementById('contact-message').value.trim();
+                if (!name || !email || !msg) {
+                    contactBtn.innerHTML = '<span class="shimmer-overlay"></span>⚠ Please fill required fields';
+                    contactBtn.style.background = 'linear-gradient(135deg,#5a3a00,#8a5800)';
+                    setTimeout(() => {
+                        contactBtn.innerHTML = '<span class="shimmer-overlay"></span>Send Message';
+                        contactBtn.style.background = '';
+                    }, 2500);
+                    return;
+                }
+                contactBtn.innerHTML = '<span class="shimmer-overlay"></span>✓ Message Sent — We\'ll respond within 2 hours';
+                contactBtn.style.background = 'linear-gradient(135deg,#1a4a1a,#2d7a2d)';
+                contactBtn.disabled = true;
+            });
+        }
+
+        // FAQ toggle icon animation
+        document.querySelectorAll('details').forEach(d => {
+            d.addEventListener('toggle', () => {
+                const icon = d.querySelector('summary span:last-child');
+                if (icon) icon.textContent = d.open ? '−' : '+';
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,165 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXORA Tourbillon — CHF 124,000 | Masters of Time</title>
+    <meta name="description"
+        content="LUXORA Tourbillon — Flying tourbillon with 320 individually crafted components. The pinnacle of Swiss watchmaking." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="inner.css" />
+</head>
+
+<body>
+
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#collection">Collection</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="index.html#specs">Craftsmanship</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="index.html#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="tourbillon-hero.png" alt="LUXORA Tourbillon" />
+        </div>
+        <div class="page-hero-content">
+            <p class="section-eyebrow">Signature Piece · CHF 124,000</p>
+            <h1 class="page-hero-title">LUXORA<br><em
+                    style="color:var(--gold-light);font-style:italic;">Tourbillon</em></h1>
+            <p class="page-hero-sub">The flying tourbillon — horology's most virtuosic complication — executed with 320
+                components, each polished by hand over 1,200 hours.</p>
+            <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+                <a href="index.html#order" class="primary-btn shimmer-btn">
+                    <span class="shimmer-overlay"></span>
+                    Reserve This Piece
+                </a>
+                <a href="index.html#collection" class="glass-btn">← Back to Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── DETAIL 1: THE TOURBILLON ── -->
+    <section class="detail-section">
+        <div class="detail-inner reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="tourbillon-cage.png" alt="Flying Tourbillon Mechanism" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Complication</p>
+                <h2 class="section-title">Flying<br><em>Tourbillon</em></h2>
+                <p>Invented by Abraham-Louis Breguet in 1801, the tourbillon was conceived to counteract the effects of
+                    gravity on a pocket watch's balance wheel. LUXORA's flying variant removes the upper bridge
+                    entirely, allowing an unobstructed view of the rotating cage.</p>
+                <p>Our cage completes one full rotation every 60 seconds, visible through the dial at 6 o'clock. It
+                    contains 68 individual components weighing just 0.28 grams combined.</p>
+                <ul class="detail-specs-list">
+                    <li><span>Tourbillon Period</span><span>60 seconds</span></li>
+                    <li><span>Cage Components</span><span>68 pieces</span></li>
+                    <li><span>Cage Weight</span><span>0.28 grams</span></li>
+                    <li><span>Total Components</span><span>320 pieces</span></li>
+                    <li><span>Assembly Time</span><span>1,200 hours</span></li>
+                    <li><span>Accuracy</span><span>±1 sec / day COSC</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── DETAIL 2: THE CASE ── -->
+    <section class="detail-section" style="background:#050505;">
+        <div class="detail-inner reversed reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="tourbillon-dial.png" alt="Tourbillon Case and Dial" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Case & Dial</p>
+                <h2 class="section-title">Polished to<br><em>Perfection</em></h2>
+                <p>The 42mm platinum case features alternating polished and brushed surfaces, shaped by hand using
+                    traditional techniques before being machine-finished to tolerances of 0.01mm.</p>
+                <p>The flinqué enamel dial is fired in a ceramic kiln at 850°C and hand-guillochéd with a sunburst
+                    pattern — each dial takes four days to produce.</p>
+                <ul class="detail-specs-list">
+                    <li><span>Case Material</span><span>950 Platinum</span></li>
+                    <li><span>Case Diameter</span><span>42mm</span></li>
+                    <li><span>Case Height</span><span>9.8mm</span></li>
+                    <li><span>Dial</span><span>Flinqué Enamel</span></li>
+                    <li><span>Crystal</span><span>Double-dome Sapphire</span></li>
+                    <li><span>Water Resistance</span><span>30m</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section style="padding: 100px 24px; text-align: center; background: var(--black-rich);">
+        <div
+            style="display:inline-block; padding: 8px 24px; border:1px solid var(--gold-dim); border-radius:40px; margin-bottom:24px;">
+            <p class="section-eyebrow" style="margin:0;">Bestseller · Only 18 Pieces Per Year</p>
+        </div>
+        <h2 class="section-title" style="max-width:600px; margin: 0 auto 20px;">The Apex of<br><em>Swiss Horology</em>
+        </h2>
+        <p style="color:var(--white-dim); max-width:480px; margin: 0 auto 40px; font-size:0.95rem; line-height:1.8;">
+            Each LUXORA Tourbillon is delivered with white-glove service, a personal visit from our master watchmaker.
+        </p>
+        <a href="index.html#order" class="primary-btn shimmer-btn" style="font-size:0.8rem; padding:18px 48px;">
+            <span class="shimmer-overlay"></span>
+            Reserve — CHF 124,000
+        </a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="index.html#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

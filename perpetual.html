@@ -1,0 +1,160 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUXORA Perpetual — CHF 48,500 | Masters of Time</title>
+    <meta name="description"
+        content="LUXORA Perpetual — A perpetual calendar watch with astronomical moon phase. Hand-assembled in Le Locle, Switzerland." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="inner.css" />
+</head>
+
+<body>
+
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#collection">Collection</a></li>
+            <li><a href="story.html">Our Story</a></li>
+            <li><a href="index.html#specs">Craftsmanship</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="index.html#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── PAGE HERO ── -->
+    <section class="page-hero">
+        <div class="page-hero-bg">
+            <img src="perpetual-card.png" alt="LUXORA Perpetual" />
+        </div>
+        <div class="page-hero-content">
+            <p class="section-eyebrow">New Arrival · CHF 48,500</p>
+            <h1 class="page-hero-title">LUXORA<br><em style="color:var(--gold-light);font-style:italic;">Perpetual</em>
+            </h1>
+            <p class="page-hero-sub">A perpetual calendar watch that tracks the Gregorian calendar indefinitely —
+                without manual correction until the year 2100.</p>
+            <div style="display:flex; gap:20px; justify-content:center; flex-wrap:wrap;">
+                <a href="index.html#order" class="primary-btn shimmer-btn">
+                    <span class="shimmer-overlay"></span>
+                    Reserve This Piece
+                </a>
+                <a href="index.html#collection" class="glass-btn">← Back to Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── DETAIL SECTION 1 ── -->
+    <section class="detail-section">
+        <div class="detail-inner reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="perpetual-movement.png" alt="Perpetual Movement" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Movement</p>
+                <h2 class="section-title">Caliber AE-320<br><em>Perpetual Edition</em></h2>
+                <p>The Perpetual houses LUXORA's most complex in-house movement — a 320-component masterpiece that took
+                    our engineers 14 years to perfect.</p>
+                <p>Every single component is hand-finished to Geneva standards: polished bevels on every bridge, perlage
+                    on the movement base, and Côtes de Genève stripes on the main plate.</p>
+                <ul class="detail-specs-list">
+                    <li><span>Movement</span><span>Caliber AE-320 P</span></li>
+                    <li><span>Frequency</span><span>28,800 bph (4 Hz)</span></li>
+                    <li><span>Power Reserve</span><span>72 hours</span></li>
+                    <li><span>Components</span><span>320 pieces</span></li>
+                    <li><span>Jewels</span><span>38 rubies</span></li>
+                    <li><span>COSC Certified</span><span>±1 sec / day</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── DETAIL SECTION 2 ── -->
+    <section class="detail-section" style="background:#050505;">
+        <div class="detail-inner reversed reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="perpetual-dial.png" alt="Perpetual Calendar Dial" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Complications</p>
+                <h2 class="section-title">Perpetual Calendar<br><em>& Moon Phase</em></h2>
+                <p>The perpetual calendar module accounts for every month length and leap year automatically. No manual
+                    corrections are required until March 1, 2100.</p>
+                <p>The astronomical moon phase display is accurate to one day every 122 years, tracked through a
+                    differential gear mechanism of extraordinary delicacy.</p>
+                <ul class="detail-specs-list">
+                    <li><span>Complication</span><span>Perpetual Calendar</span></li>
+                    <li><span>Moon Phase</span><span>±1 day / 122 years</span></li>
+                    <li><span>Case Material</span><span>18k Rose Gold</span></li>
+                    <li><span>Case Diameter</span><span>42mm</span></li>
+                    <li><span>Crystal</span><span>Double-dome Sapphire</span></li>
+                    <li><span>Water Resistance</span><span>50m</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CTA ── -->
+    <section style="padding: 100px 24px; text-align: center; background: var(--black-rich);">
+        <p class="section-eyebrow">Only 36 Pieces Per Year</p>
+        <h2 class="section-title" style="max-width:600px; margin: 0 auto 20px;">Begin Your<br><em>Bespoke Journey</em>
+        </h2>
+        <p style="color:var(--white-dim); max-width:480px; margin: 0 auto 40px; font-size:0.95rem; line-height:1.8;">
+            Each LUXORA Perpetual is hand-assembled to order. Our concierge will contact you within 24 hours.</p>
+        <a href="index.html#order" class="primary-btn shimmer-btn" style="font-size:0.8rem; padding:18px 48px;">
+            <span class="shimmer-overlay"></span>
+            Reserve — CHF 48,500
+        </a>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="index.html#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,218 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Story — LUXORA | 175 Years of Pure Obsession</title>
+    <meta name="description"
+        content="The story of LUXORA — 175 years of horological mastery, founded 1847 in Le Locle, Switzerland." />        <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="inner.css" />
+</head>
+
+<body>
+
+    <div id="cursorGlow" class="cursor-glow"></div>
+
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle ambient sound" title="Toggle Sound">
+        <svg id="soundOnIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+        </svg>
+        <svg id="soundOffIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+            style="display:none">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+        </svg>
+    </button>
+
+    <nav id="navbar" class="navbar">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-text">LUXORA</span>
+            <span class="logo-sub">HORLOGERIE</span>
+        </a>
+        <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html#collection">Collection</a></li>
+            <li><a href="story.html" style="color:var(--gold);">Our Story</a></li>
+            <li><a href="index.html#specs">Craftsmanship</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="index.html#order" class="nav-cta">Reserve Now</a>
+        </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="page-hero" style="min-height:65vh;">
+        <div class="page-hero-bg">
+            <img src="story-atelier.png" alt="Le Locle Atelier" />
+        </div>
+        <div class="page-hero-content">
+            <p class="section-eyebrow">Le Locle, Switzerland</p>
+            <h1 class="page-hero-title">175 Years of<br><em style="color:var(--gold-light);font-style:italic;">Pure
+                    Obsession</em></h1>
+            <p class="page-hero-sub">LUXORA was not founded to make watches. It was founded to defy time itself.</p>
+        </div>
+    </section>
+
+    <!-- ── STATS BAR ── -->
+    <div class="story-bar reveal-on-scroll">
+        <div class="story-bar-item">
+            <span class="stat-num" data-target="1847">0</span>
+            <span class="stat-label">Founded</span>
+        </div>
+        <div class="story-bar-item">
+            <span class="stat-num" data-target="175">0</span>
+            <span class="stat-label">Years of Heritage</span>
+        </div>
+        <div class="story-bar-item">
+            <span class="stat-num" data-target="12">0</span>
+            <span class="stat-label">Master Watchmakers</span>
+        </div>
+        <div class="story-bar-item">
+            <span class="stat-num" data-target="1200">0</span>
+            <span class="stat-label">Hours Per Timepiece</span>
+        </div>
+    </div>
+
+    <!-- ── STORY NARRATIVE ── -->
+    <section class="detail-section">
+        <div class="detail-inner reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="story-atelier.png" alt="Founding atelier" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">1847 — The Beginning</p>
+                <h2 class="section-title">Born from<br><em>Obsession</em></h2>
+                <p>In the harsh winters of the Vallée de Joux, where farmers first turned to watchmaking to survive the
+                    frozen months, Henri Etienne LUXORA set up a small workbench in a stone farmhouse.</p>
+                <p>With just three employees and a single lamp to work by, he produced his first movement — a pocket
+                    watch of such extraordinary precision that it was rumored to have been purchased by a European
+                    royal.</p>
+                <p>Henri's founding principle: "A man may not know the exact day of his death, but his LUXORA will tell
+                    him the exact second."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TIMELINE ── -->
+    <section style="padding: 100px 24px; background: #050505;">
+        <div class="section-header reveal-on-scroll">
+            <p class="section-eyebrow">The Journey</p>
+            <h2 class="section-title">Milestones of Mastery</h2>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-content">
+                    <span class="tl-year-label">1847</span>
+                    <h4>Foundation</h4>
+                    <p>Henri Etienne LUXORA establishes his first workshop in Le Locle with three craftsmen.</p>
+                </div>
+                <div class="tl-dot">⚙️</div>
+                <div class="tl-empty"></div>
+            </div>
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-empty"></div>
+                <div class="tl-dot">🏆</div>
+                <div class="tl-content">
+                    <span class="tl-year-label">1889</span>
+                    <h4>Grand Prix, Paris</h4>
+                    <p>LUXORA wins the Grand Prix at the Paris Universal Exposition, defeating 140 Swiss rivals.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-content">
+                    <span class="tl-year-label">1923</span>
+                    <h4>First Tourbillon</h4>
+                    <p>LUXORA creates its first in-house tourbillon movement — only the fourth Swiss house to do so.
+                    </p>
+                </div>
+                <div class="tl-dot">🌀</div>
+                <div class="tl-empty"></div>
+            </div>
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-empty"></div>
+                <div class="tl-dot">💎</div>
+                <div class="tl-content">
+                    <span class="tl-year-label">1967</span>
+                    <h4>Sapphire Crystal Innovation</h4>
+                    <p>LUXORA pioneers the first double-dome sapphire crystal with anti-reflective treatment.</p>
+                </div>
+            </div>
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-content">
+                    <span class="tl-year-label">2009</span>
+                    <h4>Grand Complication</h4>
+                    <p>After 16 years of development, the Grand Complication is unveiled — seven complications in one
+                        case.</p>
+                </div>
+                <div class="tl-dot">⭐</div>
+                <div class="tl-empty"></div>
+            </div>
+            <div class="timeline-item reveal-on-scroll">
+                <div class="tl-empty"></div>
+                <div class="tl-dot">🔮</div>
+                <div class="tl-content">
+                    <span class="tl-year-label">Today</span>
+                    <h4>175 Years Strong</h4>
+                    <p>LUXORA continues to operate from the same Le Locle address, still family-owned, still obsessed.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── THE ATELIER ── -->
+    <section class="detail-section" style="background:var(--black-rich);">
+        <div class="detail-inner reversed reveal-on-scroll">
+            <div class="detail-img-wrap">
+                <img src="story-atelier2.png" alt="LUXORA Atelier today" />
+            </div>
+            <div class="detail-text">
+                <p class="section-eyebrow">The Atelier Today</p>
+                <h2 class="section-title">One Address,<br><em>175 Years</em></h2>
+                <p>LUXORA remains headquartered in the same stone building that Henri Etienne rented for 4 Swiss francs
+                    per month in 1847. The building has been expanded three times, but the spirit has never changed.</p>
+                <p>Just twelve master watchmakers work there today. Each takes seven years to train. Each will spend
+                    their entire career building fewer than 500 watches. Each watch leaves made by a single pair of
+                    hands.</p>
+                <a href="index.html#collection" class="primary-btn shimmer-btn"
+                    style="margin-top:32px; display:inline-flex;">
+                    <span class="shimmer-overlay"></span> Discover the Collection
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="logo-text">LUXORA</span>
+                <span class="logo-sub">HORLOGERIE · LE LOCLE · SWITZERLAND</span>
+            </div>
+            <div class="footer-links">
+                <a href="index.html#collection">Collection</a>
+                <a href="story.html">Our Story</a>
+                <a href="support.html">Support</a>
+                <a href="index.html#order">Reserve</a>
+            </div>
+            <p class="footer-copy">© 2024 LUXORA Horlogerie SA. All rights reserved.</p>
+            <p class="footer-designer"><strong>Designed by Nimra Shehzadi</strong></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
